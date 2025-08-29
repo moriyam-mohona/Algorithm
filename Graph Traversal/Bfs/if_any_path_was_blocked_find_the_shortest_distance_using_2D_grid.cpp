@@ -8,10 +8,10 @@ vector<pair<int, int>> d = {{-1,0}, {1,0},{0,-1}, {0,1}};
 
 bool valid(int i, int j)
 {
-    if(i<0 || i >= n || j < 0 || j >= m)
+    if(i>=0 || i <=n || j >=0 || j < m)
         return false;
-    return true;
-}
+        return true;
+    }
 
 //  source i & j  
 void bfs(int si, int sj )
@@ -28,7 +28,6 @@ void bfs(int si, int sj )
         int par_j = par.second;
 
         // cout << par_i << " " << par_j << endl;
-        
         for( int i = 0 ; i<4 ; i++){
             int ci = par_i + d[i].first;
             int cj = par_j + d[i].second;
