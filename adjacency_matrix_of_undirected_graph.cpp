@@ -15,22 +15,19 @@ int main(){
             }        
         }
       }
-
-
     while(e--){
     int a,b;
     cin >>  a >> b;
     adj_mat[a][b] =1;
     adj_mat[b][a] =1; //for undericted graph
     }
-        for(int i=0; i<n; i++){
+     for(int i=0; i<n; i++){
         for(int j=0; j<n; j++){
-            cout <<  adj_mat[i][j] << " ";
+         cout <<  adj_mat[i][j] << " ";
         }
         cout << endl;
     }   
     return 0;
-
 }
 
 // 5 5
