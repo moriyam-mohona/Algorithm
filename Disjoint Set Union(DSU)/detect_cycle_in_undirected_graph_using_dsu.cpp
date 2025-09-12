@@ -1,7 +1,3 @@
-// Detect cycle in undirected graph
-// Easy Way
-
-
 #include<bits/stdc++.h>
 using namespace std;
 
@@ -33,15 +29,11 @@ void dus_union(int node1, int node2)
     }
 }
 
-
-
 int  main()
 {
-
     memset(par, -1, sizeof(par));
     memset(group_size, 11, sizeof(group_size));
-
-
+    
     int n,e;
     cin >> n >> e;
     bool cycle = false;
