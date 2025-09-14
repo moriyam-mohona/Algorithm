@@ -14,6 +14,6 @@ int fact(int n)
 
 int main()
 {
-    fact(5);
+    cout << fact(5);
     return 0;
 }
