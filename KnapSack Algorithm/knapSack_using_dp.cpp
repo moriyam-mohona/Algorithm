@@ -29,7 +29,6 @@ int knapsack(int i, int mx_weight)
 int main()
 {
     int n, mx_weight;
-    
     cin >> n;
     for(int i=0; i<n; i++)
     cin >> val[i];
