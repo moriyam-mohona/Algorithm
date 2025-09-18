@@ -5,7 +5,7 @@ using namespace std;
 long long int dp[1005];
 long long int fibo(long long int n)
 {
-    if(n>2)
+    if(n<2)
         return n;
     if(dp[n] != -1)
         return dp[n];
